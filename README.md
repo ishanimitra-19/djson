@@ -24,9 +24,6 @@ A handheld DJ deck that blends songs with beatmatched transitions and layers hou
 
 Full wiring: [WIRING.md](WIRING.md) · Fritzing diagram: [docs/wiring.png](docs/wiring.png)
 
-## Enclosure
-Designed from scratch in OpenSCAD and 3D printed. Source and STLs are in [`enclosure/`](enclosure/).
-
 ## Run it
 ```
 python3 -m venv .venv && source .venv/bin/activate
@@ -46,6 +43,5 @@ No deck plugged in? `python virtual_deck.py` runs the on-screen deck with keyboa
 | `engine.py` | Real-time audio: two synced decks, crossfader, drums, effects, riser |
 | `virtual_deck.py` | Laptop app: plays audio and talks to the deck over USB serial |
 | `djson_deck/djson_deck.ino` | ESP32 firmware: reads controls, draws the screen |
-| `enclosure/` | OpenSCAD source and STL print files |
 
 Songs aren't included (copyrighted); bring your own.
