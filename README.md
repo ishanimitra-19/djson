@@ -46,4 +46,4 @@ brew install rubberband ffmpeg
 | `virtual_deck.py` | Laptop app: plays audio and talks to the deck over USB serial |
 | `djson_deck/djson_deck.ino` | ESP32 firmware: reads controls, draws the screen |
 
-Songs aren't included (copyrighted); bring your own.
+Songs aren't included. Claude Opus 5.5 used to build. 
