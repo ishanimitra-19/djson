@@ -34,7 +34,6 @@ brew install rubberband ffmpeg
 2. Upload `djson_deck/djson_deck.ino` to the T-Display (Arduino IDE, TFT_eSPI, upload speed 115200).
 3. Close the Serial Monitor and run `python virtual_deck.py --port auto`.
 
-No deck plugged in? `python virtual_deck.py` runs the on-screen deck with keyboard controls.
 
 ## Files
 | File | What it is |
