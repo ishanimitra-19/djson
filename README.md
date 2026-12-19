@@ -22,7 +22,10 @@ A handheld DJ deck that blends songs with beatmatched transitions and layers hou
 | DROP / ECHO / SWEEP buttons | G26 / G27 / G17 |
 | HC-SR04 ultrasonic sensor | Trig G21, Echo G37 |
 
-Full wiring: [WIRING.md](WIRING.md) · Fritzing diagram: [docs/wiring.png](docs/wiring.png)
+### Wiring diagram
+![D JSON wiring diagram](docs/wiring.png)
+
+Full pin-by-pin notes: [WIRING.md](WIRING.md)
 
 ## Run it
 ```
