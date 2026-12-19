@@ -1,4 +1,4 @@
-# D JSON — house remix deck
+# D JSON - house remix deck
 
 A handheld DJ deck that blends songs with beatmatched transitions and layers house drums on top. The ESP32 deck holds every control; the laptop only plays the sound.
 
